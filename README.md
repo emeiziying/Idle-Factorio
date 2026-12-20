@@ -4,7 +4,7 @@
   <img src="https://img.shields.io/badge/React-19.1.0-blue" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-5.8.3-blue" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vite-7.0.4-purple" alt="Vite">
-  <img src="https://img.shields.io/badge/License-MIT-green" alt="License">
+  <img src="https://img.shields.io/badge/License-MITNC--1.0-red" alt="License">
 </p>
 
 <p align="center">
@@ -201,7 +201,7 @@ graph TD
 
 ## 📄 许可证
 
-本项目基于 [MIT 许可证](./LICENSE) 开源。
+本仓库原创代码采用 [MIT + NO CLAUDE License（MITNC-1.0）](./LICENSE)。此前按 MIT 发布的版本保留原授权，第三方内容仍遵循各自许可证。
 
 ## 🙏 致谢
 
